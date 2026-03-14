@@ -51,7 +51,7 @@ async def message_handler(msg:Message):
     if T.lower()=='seni kim yaratgan'or T.lower()=='seni kim yasagan':
         await msg.answer('Asadbek')
     else:
-        await msg.answer('Salom')
+        await msg.answer('Salom Akbarjom')
 
 
 async def main():
